@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+
+  /* Tema "galeria" quase-preto com acento rosa — fotos saltam no escuro */
+  --color-bg: #0a0a0b;
+  --color-card: #161618;
+  --color-accent: #f43f5e; /* rosa */
+}
+
+* {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html,
+body {
+  min-height: 100dvh;
+  color: #f2f2f3;
+  background: var(--color-bg);
+}
+
+::selection {
+  background: #f43f5e;
+  color: #0a0a0b;
+}
